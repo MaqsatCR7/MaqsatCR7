@@ -1,4 +1,4 @@
-# Hi, I'm Maqsat Nauanuly 👋
+# I'm Maksat Nauanuly 
 
 Second-year **Software Engineering** student at **Astana IT University (AITU)**, Astana, Kazakhstan.  
 I build responsive web applications, backend APIs, and Java/Go software projects — currently focusing on **Next.js**, **Node.js**, **Go**, and **Software Architecture**.
